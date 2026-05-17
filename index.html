@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>血清素症候群 (Serotonin Syndrome) 臨床探討</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="glass-panel">
+            <h1>血清素症候群</h1>
+            <h2>Serotonin Syndrome</h2>
+            <p>臨床案例分析與處置指南</p>
+            <div class="scroll-indicator">↓ 往下捲動開始</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- 第一部分：病理機轉與臨床表徵 -->
+        <section class="fade-in section-card">
+            <h2 class="section-title">一、 病理機轉與臨床表徵</h2>
+            <p class="subtitle">Pathophysiology & Clinical Manifestations</p>
+            
+            <div class="content-block">
+                <h3>1. 病患發生了什麼事？ (誘發事件)</h3>
+                <p><strong>行為：</strong>病患因憂鬱症治療效果不佳，產生無望感與自殺衝動，<strong>一次吞服了大量的 duloxetine (千憂解) 膠囊</strong>。</p>
+                <p><strong>藥理學背景：</strong>Duloxetine 屬於 SNRI (血清素與正腎上腺素回收抑制劑)，是一種強效的血清素類藥物。</p>
+            </div>
+
+            <div class="content-block">
+                <h3>2. 身體內的生理反應？ (病理機轉)</h3>
+                <p>大量服用會嚴重阻斷神經突觸前 (presynaptic) 的血清素回收機制，導致突觸間隙中的血清素濃度急遽飆升，過度刺激中樞與周邊神經系統的突觸後血清素受體（特別是 <strong>5-HT1A 與 5-HT2A 受體</strong>），引發<strong>血清素毒性 (Serotonin Toxicity)</strong>。</p>
+                <div class="image-block">
+                    <img src="SS mechanism.png" alt="血清素症候群分子病理機轉 (SS Pathophysiology Mechanism)" class="responsive-img">
+                    <div class="image-caption">圖一：血清素症候群 (SS) 分子與受體病理生理機轉</div>
+                </div>
+            </div>
+
+            <div class="content-block highlight-block">
+                <h3>3. 進而造成什麼表徵？ (經典三聯症 Classic Triad)</h3>
+                <ul class="feature-list">
+                    <li><span class="icon">🧠</span><strong>精神狀態改變 (Mental status changes)</strong> ➔ 意識不清</li>
+                    <li><span class="icon">🔥</span><strong>自主神經活動過度 (Autonomic hyperactivity)</strong> ➔ 體溫升高 (39.2°C)、心跳加快與血壓升高</li>
+                    <li><span class="icon">⚡</span><strong>神經肌肉異常 (Neuromuscular abnormalities)</strong> ➔ 肌肉僵硬</li>
+                </ul>
+            </div>
+
+            <!-- Quiz 1 -->
+            <div class="quiz-container" id="quiz1" data-unlock="stage-1">
+                <div class="quiz-badge">💡 答對題目解鎖後續內容</div>
+                <p class="quiz-question">下列何種情境下，病患若出現疑似症狀，臨床醫師應將血清素症候群視為「排除性診斷」而非直接確診？</p>
+                <div class="quiz-options">
+                    <button class="option-btn" data-correct="false">(A) 蓄意吞服大量 duloxetine</button>
+                    <button class="option-btn" data-correct="true">(B) 穩定服用固定劑量的血清素藥物數個月</button>
+                    <button class="option-btn" data-correct="false">(C) 剛開始服用血清素藥物</button>
+                    <button class="option-btn" data-correct="false">(D) 同時服用兩種血清素類藥物</button>
+                </div>
+                <div class="quiz-feedback hidden">
+                    <p><strong>正確解答：(B)</strong><br>服用「穩定劑量」的患者極少發生此症狀。若沒有藥物過量、改變劑量或藥物交互作用的明確用藥史，血清素症候群就必須降級為「排除性診斷」。</p>
+                    <button class="continue-btn hidden" onclick="scrollToNext('stage-1-start')">解鎖並繼續閱讀 ↓</button>
+                </div>
+            </div>
+
+            <div class="locked-content stage-1" id="stage-1-start">
+                <div class="content-block mt-4">
+                    <h3>4. 診斷標準 (Diagnostic Criteria)</h3>
+                    <p>主要依據 <strong>Hunter 毒性標準 (Hunter Toxicity Criteria)</strong>：</p>
+                    <div class="criteria-box">
+                        <h4>前提要件 (Presence of a serotonergic agent)</h4>
+                        <ul>
+                            <li>血清素類藥物過量 (本案林小姐符合此項)</li>
+                            <li>兩種血清素類藥物產生交互作用</li>
+                            <li>剛開始使用或增加劑量</li>
+                        </ul>
+                        <h4>臨床條件 (具備下列其一神經肌肉異常)</h4>
+                        <ul>
+                            <li>自發性陣攣 (Spontaneous clonus)</li>
+                            <li>誘發性陣攣 或 眼球陣攣 伴隨 躁動 或 出汗</li>
+                            <li>顫抖 伴隨 反射亢進</li>
+                            <li><strong>肌肉高張/僵硬 伴隨 體溫 > 38°C 與 眼球/誘發性陣攣</strong></li>
+                        </ul>
+                    </div>
+                    <div class="image-block">
+                        <img src="SS diagnosis.png" alt="Hunter 毒性診斷標準流程 (Hunter Criteria Decision Tree)" class="responsive-img">
+                        <div class="image-caption">圖二：UpToDate 推薦 Hunter 毒性診斷標準決策樹流程</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第二部分：臨床鑑別診斷 -->
+        <section class="fade-in section-card locked-content stage-1">
+            <h2 class="section-title">二、 臨床鑑別診斷</h2>
+            <p class="subtitle">Differential Diagnosis</p>
+            <p>急診遇到「高燒、意識改變、肌肉僵硬」的病患，須與下列急症進行鑑別。血清素症候群主要為臨床診斷，釐清各疾病的機轉與表徵差異至關重要。</p>
+
+            <!-- Quiz 2 -->
+            <div class="quiz-container" id="quiz2" data-unlock="stage-2">
+                <div class="quiz-badge">💡 答對題目解鎖後續內容 (多選)</div>
+                <p class="quiz-question">下列哪些<strong>不是</strong>「血清素症候群 (SS)」的典型表現？（請選出屬於其他疾病的特徵）</p>
+                <div class="quiz-options multi-select">
+                    <button class="option-btn" data-correct="true">鉛管樣僵硬與反射減弱 (NMS特徵)</button>
+                    <button class="option-btn" data-correct="true">全身無汗與黏膜乾燥 (抗膽鹼特徵)</button>
+                    <button class="option-btn" data-correct="false">嚴重的反射亢進與陣攣</button>
+                    <button class="option-btn" data-correct="false">腸音活躍與大量出汗</button>
+                    <button class="option-btn" data-correct="true">僅在麻醉手術中發生 (惡性高溫特徵)</button>
+                    <button class="option-btn" data-correct="true">極度躁動發燒，但神經肌肉反射完全正常 (擬交感中毒特徵)</button>
+                </div>
+                <button class="submit-btn" id="quiz2-submit">提交答案</button>
+                <div class="quiz-feedback hidden">
+                    <p><strong>完全正確！</strong><br>SS 病患的神經肌肉與自律神經會呈現極度活躍（反射亢進、陣攣、出汗、腸音活躍），因此表現出「鉛管樣僵硬/反射減弱」、「乾燥無汗」、「麻醉誘發」或是「反射完全正常」的選項都<strong>不是</strong> SS，而是我們需要鑑別排除的其他急症（NMS、抗膽鹼毒性、惡性高溫、擬交感神經藥物中毒）。</p>
+                    <button class="continue-btn hidden" onclick="scrollToNext('stage-2-start')">解鎖並繼續閱讀 ↓</button>
+                </div>
+            </div>
+
+            <div class="locked-content stage-2" id="stage-2-start">
+                <div class="grid-layout">
+                    <div class="grid-card">
+                        <h3>1. 抗精神病藥物惡性症候群 (NMS)</h3>
+                        <p><strong>致病：</strong>多巴胺拮抗劑 (抗精神病藥物)。</p>
+                        <p><strong>相異處：</strong>NMS 發展緩慢（數天到數週）。表現為「鉛管樣僵硬」與<strong>反射減弱</strong>，有別於 SS 典型的反射亢進與陣攣（停藥後 SS 24小時內消退，NMS 需平均 9 天）。</p>
+                    </div>
+                    <div class="grid-card">
+                        <h3>2. 抗膽鹼毒性</h3>
+                        <p><strong>致病：</strong>阻斷乙醯膽鹼受體。</p>
+                        <p><strong>相異處：</strong>具有「乾燥」特徵（無汗、乾燥、腸音減弱）。SS 患者通常會<strong>出汗</strong>且<strong>腸音活躍</strong>。</p>
+                    </div>
+                    <div class="grid-card">
+                        <h3>3. 惡性高溫</h3>
+                        <p><strong>致病：</strong>吸入性麻醉劑或去極化肌肉鬆弛劑。</p>
+                        <p><strong>相異處：</strong>與吸入麻醉劑或 Succinylcholine 暴露相關，幾乎只發生在手術室插管麻醉環境，與家庭用藥過量無涉。</p>
+                    </div>
+                    <div class="grid-card">
+                        <h3>4. 擬交感神經藥物中毒</h3>
+                        <p><strong>致病：</strong>古柯鹼、安非他命等過度刺激。</p>
+                        <p><strong>相異處：</strong>缺乏 SS 典型的神經肌肉異常（雖然患者可能躁動顫抖，但不會有病理性的陣攣或反射亢進）。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第三部分：臨床處置原則 -->
+        <section class="fade-in section-card locked-content stage-2">
+            <h2 class="section-title">三、 該給予什麼臨床處置</h2>
+            <p class="subtitle">Clinical Management</p>
+
+            <!-- Quiz 3 -->
+            <div class="quiz-container" id="quiz3" data-unlock="stage-3">
+                <div class="quiz-badge">💡 答對題目解鎖後續內容</div>
+                <p class="quiz-question">當你懷疑病人因為吃了某種藥物而引發嚴重的致命反應（例如全身發高燒、意識不清）時，最關鍵的「第一步」處置通常是什麼？</p>
+                <div class="quiz-options">
+                    <button class="option-btn" data-correct="false">(A) 趕快給他吃一般的退燒藥</button>
+                    <button class="option-btn" data-correct="true">(B) 立即停用懷疑惹禍的藥物</button>
+                    <button class="option-btn" data-correct="false">(C) 用繩子把他綁起來避免亂動</button>
+                    <button class="option-btn" data-correct="false">(D) 觀察幾天看看會不會自己好</button>
+                </div>
+                <div class="quiz-feedback hidden">
+                    <p><strong>正確解答：(B) 立即停藥</strong><br>移除致病原因永遠是第一步。此外，一般退燒藥對此症無效（發燒源於肌肉活動），且絕對禁止使用物理綁縛（會導致肌肉持續收縮引發致命併發症）。</p>
+                    <button class="continue-btn hidden" onclick="scrollToNext('stage-3-start')">解鎖並繼續閱讀 ↓</button>
+                </div>
+            </div>
+
+            <div class="locked-content stage-3" id="stage-3-start">
+                <h3 class="subtitle-bold">第一部分：五大核心處置武器 (Five Core Modalities)</h3>
+                <p class="section-intro">在急診面對血清素症候群時，臨床醫師具備以下五大核心支持與對抗武器：</p>
+                
+                <div class="treatment-steps">
+                    <div class="step border-blue">
+                        <div class="step-num bg-blue">1</div>
+                        <div class="step-content">
+                            <h4 class="weapon-title">立即停藥與輸液支持</h4>
+                            <p>立即停用所有可能致病的血清素藥物。給予高濃度氧氣（維持血氧 &ge; 94%）並<strong>補充足量靜脈生理食鹽水點滴</strong>，以預防骨骼肌持續收縮引發的橫紋肌溶解症與急性腎衰竭。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step border-red">
+                        <div class="step-num bg-red">2</div>
+                        <div class="step-content">
+                            <h4 class="weapon-title">BZD 化學鎮靜 <span class="danger-tag">⚠️ 物理約束絕對禁忌</span></h4>
+                            <p>首選靜脈注射 <strong>Benzodiazepines (BZD, 如 Lorazepam / Diazepam)</strong> 以控制精神躁動、顫抖與肌肉痙攣。<br>
+                            <strong>【⚠️ 絕對禁忌與警告】</strong>：<strong>絕對禁止對病患進行物理性約束（綁人）</strong>，病患拼命掙扎引起的肌肉收縮會瞬間產生致命高熱與重度乳酸中毒。同時<strong>避免使用 Haloperidol 等抗精神病藥物</strong>，以免阻礙排汗散熱。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step border-gray">
+                        <div class="step-num bg-gray">3</div>
+                        <div class="step-content">
+                            <h4 class="weapon-title">精準自律神經藥物控制 <span class="danger-tag">⚠️ 禁用 Dopamine</span></h4>
+                            <p>針對嚴重高血壓與心動過速，首選<strong>超短效血管活性藥物（如 Esmolol）</strong>，禁用長效 Propranolol。低血壓患者首選低劑量<strong>直接作用型血管加壓藥（如 Norepinephrine / Phenylephrine）</strong>，<strong>絕對禁用 Dopamine</strong>，以防血壓失控暴衝致死。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step border-orange">
+                        <div class="step-num bg-orange">4</div>
+                        <div class="step-content">
+                            <h4 class="weapon-title">特異性血清素解毒劑</h4>
+                            <p>若支持療法與 BZD 反應不佳，給予 5-HT1A/2A 拮抗劑 <strong>Cyproheptadine</strong>，首劑口服或經胃管給予 12 mg，隨後每 2 小時給予 2 mg 滴定，直至臨床症狀改善。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step border-dark">
+                        <div class="step-num bg-dark">5</div>
+                        <div class="step-content">
+                            <h4 class="weapon-title">重症肌肉阻斷與插管 <span class="danger-tag">⚠️ 一般退燒藥無效</span></h4>
+                            <p>當病患體溫極速攀升逼近 40°C 或超過 41.1°C 時，<strong>一般的退燒藥（如 Acetaminophen）完全無效</strong>，因為高熱是由肌肉收縮強直產生而非腦部調定點改變。唯一的救命方法是<strong>立即給予非去極化肌鬆劑（如 Vecuronium）強制肌肉麻痺癱瘓終止產熱，同步進行氣管插管機械通氣</strong>與物理冰敷降溫。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subtitle-bold mt-5">第二部分：依病情程度分級處置 (Severity-Based Strategy)</h3>
+                <p class="section-intro">掌握處置武器後，臨床上應根據病患症狀嚴重度，進行分級的階梯式治療決策：</p>
+
+                <div class="severity-grid">
+                    <!-- 輕度 -->
+                    <div class="severity-card card-green">
+                        <div class="severity-header bg-green">🟢 輕度處置 (Mild)</div>
+                        <div class="severity-body">
+                            <h5>【臨床特徵】</h5>
+                            <p>反射亢進、肌肉震顫、瞳孔放大、大量出汗、腸音活躍，但無高燒且神智尚清醒。</p>
+                            <h5>【處置要點】</h5>
+                            <ul>
+                                <li>立即停用所有血清素類藥物</li>
+                                <li>補充靜脈輸液維持生命表徵</li>
+                                <li>給予口服或靜脈 BZD 控制顫抖</li>
+                                <li class="prognosis">預後：停藥與支持療法後 24 小時內可完全消退</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 中度 -->
+                    <div class="severity-card card-orange">
+                        <div class="severity-header bg-orange">🟡 中度處置 (Moderate)</div>
+                        <div class="severity-body">
+                            <h5>【臨床特徵】</h5>
+                            <p>發燒（體溫 &lt;40°C）、心跳過速、血壓升高、顯著精神躁動與眼球/誘發性陣攣。</p>
+                            <h5>【處置要點】</h5>
+                            <ul>
+                                <li>維持輕度處置，並進行密切心電圖監測</li>
+                                <li>使用超短效 Esmolol 控制血壓與心跳</li>
+                                <li>口服或經胃管給予特異性解毒劑 Cyproheptadine</li>
+                                <li class="prognosis">處置：收治普通病房進行全天候生命表徵監測</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 重度 -->
+                    <div class="severity-card card-red">
+                        <div class="severity-header bg-red">🔴 重度處置 (Severe, &gt;41.1°C)</div>
+                        <div class="severity-body">
+                            <h5>【臨床特徵】</h5>
+                            <p>重度昏迷（林小姐）、嚴重肌肉強直、極度高熱、代謝性乳酸中毒、橫紋肌溶解。</p>
+                            <h5>【處置要點】</h5>
+                            <ul>
+                                <li><strong>⚠️ 立即靜脈 Vecuronium 肌肉阻斷</strong> 強迫肌肉麻痺終止產熱</li>
+                                <li><strong>緊急氣管插管</strong> 與機械通氣</li>
+                                <li><strong>⚠️ 物理積極降溫</strong> (冰水冰敷/冰輸液)；退燒藥完全無效</li>
+                                <li class="prognosis">處置：立刻收治加護病房 (ICU) 進行重症監護</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer locked-content stage-3">
+        <p>💡 報告重點：簡報時請特別強調<strong>「病史與發病時序」</strong>以及<strong>「神經肌肉的理學檢查」</strong>（特別是反射與陣攣）在鑑別診斷上的重要性；同時在處置方面，強調<strong>「支持性療法、使用 BZD 鎮靜，並避免物理約束與一般退燒藥」</strong>是急診第一線的關鍵觀念。</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
